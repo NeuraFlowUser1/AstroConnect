@@ -10,7 +10,7 @@
     "BOOKING_PROJECT_ID": "003",
     "BOOKING_ENVIRONMENT": "production",
     "BOOKING_PUBLIC_ORIGIN": "https://astroadvicebykundansingh.com",
-    "BOOKING_RELEASE_DIGEST": "83ef88490f73e24e363a19e71e282b188df3ef8a79c8243b65286429562e022c"
+    "BOOKING_RELEASE_DIGEST": "8e7f8b96636ab9f7cb17a82c5d80d80f3ad6be21aa38b0c6140c1d867226fe80"
   },
   "triggers": {
     "crons": [

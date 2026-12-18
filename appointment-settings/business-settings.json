@@ -1,159 +1,215 @@
 {
-  "meeting": "google_meet",
-  "version": 1,
-  "services": [
-    {
-      "id": "vedic-astrology",
-      "name": "Vedic Astrology",
-      "enabled": true,
-      "pricing": {
-        "kind": "fixed",
-        "amount_paise": 210000,
-        "maximum_questions": 1
-      },
-      "duration_minutes": 30,
-      "required_preparation": []
-    },
-    {
-      "id": "numerology",
-      "name": "General Numerology",
-      "enabled": true,
-      "pricing": {
-        "kind": "fixed",
-        "amount_paise": 310000,
-        "maximum_questions": 1
-      },
-      "duration_minutes": 30,
-      "required_preparation": []
-    },
-    {
-      "id": "vastu",
-      "name": "Vastu Consultation",
-      "enabled": true,
-      "pricing": {
-        "kind": "fixed",
-        "amount_paise": 510000,
-        "maximum_questions": 1
-      },
-      "duration_minutes": 30,
-      "required_preparation": []
-    },
-    {
-      "id": "laal-kitaab",
-      "name": "Laal Kitaab Remedies",
-      "enabled": true,
-      "pricing": {
-        "kind": "fixed",
-        "amount_paise": 110000,
-        "maximum_questions": 1
-      },
-      "duration_minutes": 30,
-      "required_preparation": []
-    },
-    {
-      "id": "prashna-kundali",
-      "name": "Prashna Kundali",
-      "enabled": true,
-      "pricing": {
-        "kind": "per_question",
-        "amount_paise": 110000,
-        "maximum_questions": 10
-      },
-      "duration_minutes": 30,
-      "required_preparation": []
-    },
-    {
-      "id": "name-change",
-      "name": "Name Change Consultation",
-      "enabled": true,
-      "pricing": {
-        "kind": "fixed",
-        "amount_paise": 510000,
-        "maximum_questions": 1
-      },
-      "duration_minutes": 30,
-      "required_preparation": []
-    }
-  ],
-  "timezone": "Asia/Kolkata",
+  "booking_verification": {
+    "email": false,
+    "sms": false
+  },
+  "buffer_after_minutes": 0,
+  "buffer_before_minutes": 0,
+  "display_duration": true,
   "email_budget": {
     "daily": 80,
     "rolling": 2400,
     "verification_daily": 60,
     "verification_rolling": 1800
   },
-  "horizon_days": 10,
+  "horizon_days": 11,
+  "languages": [
+    "en"
+  ],
+  "location": null,
+  "meeting": "google_meet",
+  "messages": {
+    "channels": {
+      "email": true,
+      "sms": false,
+      "whatsapp": false
+    },
+    "code_daily_limit": 50,
+    "daily_limit": 200,
+    "grid": {
+      "booking_changed": {
+        "email": true,
+        "sms": false,
+        "whatsapp": false
+      },
+      "booking_confirmation": {
+        "email": true,
+        "sms": false,
+        "whatsapp": false
+      },
+      "booking_new": {
+        "email": true,
+        "sms": false,
+        "whatsapp": false
+      },
+      "booking_reminder": {
+        "email": true,
+        "sms": false,
+        "whatsapp": false
+      },
+      "enquiry_new": {
+        "email": true,
+        "sms": false,
+        "whatsapp": false
+      },
+      "enquiry_received": {
+        "email": true,
+        "sms": false,
+        "whatsapp": false
+      }
+    },
+    "team_copy": false
+  },
   "notice_minutes": 30,
-  "weekly_windows": [
+  "offer_word": {
+    "en": "Course"
+  },
+  "offers": [],
+  "provider_word": {
+    "en": "Astrologer"
+  },
+  "providers": [
     {
-      "end": "12:00",
-      "start": "10:00",
-      "weekday": 0
-    },
-    {
-      "end": "18:00",
-      "start": "15:00",
-      "weekday": 0
-    },
-    {
-      "end": "12:00",
-      "start": "10:00",
-      "weekday": 1
-    },
-    {
-      "end": "18:00",
-      "start": "15:00",
-      "weekday": 1
-    },
-    {
-      "end": "12:00",
-      "start": "10:00",
-      "weekday": 2
-    },
-    {
-      "end": "18:00",
-      "start": "15:00",
-      "weekday": 2
-    },
-    {
-      "end": "12:00",
-      "start": "10:00",
-      "weekday": 3
-    },
-    {
-      "end": "18:00",
-      "start": "15:00",
-      "weekday": 3
-    },
-    {
-      "end": "12:00",
-      "start": "10:00",
-      "weekday": 4
-    },
-    {
-      "end": "18:00",
-      "start": "15:00",
-      "weekday": 4
-    },
-    {
-      "end": "12:00",
-      "start": "10:00",
-      "weekday": 5
-    },
-    {
-      "end": "18:00",
-      "start": "15:00",
-      "weekday": 5
+      "booking": true,
+      "cancellation": {
+        "hours": null,
+        "rule": "talk"
+      },
+      "id": "default",
+      "message_language": "en",
+      "names": {
+        "en": "Kundan Singh"
+      },
+      "payment": {
+        "direct_note": {
+          "en": "At the consultation, by UPI or cash"
+        },
+        "online": true
+      },
+      "self_service": {
+        "contact_lines": false,
+        "hours_and_leave": false,
+        "see_enquiries": false
+      },
+      "seller": {
+        "address": {
+          "en": "B-23 Shantikunj, B-Block, Avenue-9, Church Road, Vasant Kunj, New Delhi-110070"
+        },
+        "email": "astroadvicebyks@gmail.com",
+        "gstin": null,
+        "legal_name": {
+          "en": "AstroAdvice by Kundan Singh"
+        },
+        "phone": "+918527790801",
+        "receipt_prefix": "AA"
+      },
+      "shown": true,
+      "status": "active"
     }
   ],
   "required_contacts": [
     "phone"
   ],
-  "slot_step_minutes": 30,
-  "booking_verification": {
-    "sms": false,
-    "email": false
+  "services": [
+    {
+      "duration_minutes": 30,
+      "enabled": true,
+      "id": "vedic-astrology",
+      "names": {
+        "en": "Vedic Astrology"
+      },
+      "pricing": {
+        "amount_paise": 210000,
+        "kind": "fixed",
+        "maximum_questions": 1
+      },
+      "provider_id": "default",
+      "required_preparation": []
+    },
+    {
+      "duration_minutes": 30,
+      "enabled": true,
+      "id": "numerology",
+      "names": {
+        "en": "General Numerology"
+      },
+      "pricing": {
+        "amount_paise": 310000,
+        "kind": "fixed",
+        "maximum_questions": 1
+      },
+      "provider_id": "default",
+      "required_preparation": []
+    },
+    {
+      "duration_minutes": 30,
+      "enabled": true,
+      "id": "vastu",
+      "names": {
+        "en": "Vastu Consultation"
+      },
+      "pricing": {
+        "amount_paise": 510000,
+        "kind": "fixed",
+        "maximum_questions": 1
+      },
+      "provider_id": "default",
+      "required_preparation": []
+    },
+    {
+      "duration_minutes": 30,
+      "enabled": true,
+      "id": "laal-kitaab",
+      "names": {
+        "en": "Laal Kitaab Remedies"
+      },
+      "pricing": {
+        "amount_paise": 110000,
+        "kind": "fixed",
+        "maximum_questions": 1
+      },
+      "provider_id": "default",
+      "required_preparation": []
+    },
+    {
+      "duration_minutes": 30,
+      "enabled": true,
+      "id": "prashna-kundali",
+      "names": {
+        "en": "Prashna Kundali"
+      },
+      "pricing": {
+        "amount_paise": 110000,
+        "kind": "per_question",
+        "maximum_questions": 10
+      },
+      "provider_id": "default",
+      "required_preparation": []
+    },
+    {
+      "duration_minutes": 30,
+      "enabled": true,
+      "id": "name-change",
+      "names": {
+        "en": "Name Change Consultation"
+      },
+      "pricing": {
+        "amount_paise": 510000,
+        "kind": "fixed",
+        "maximum_questions": 1
+      },
+      "provider_id": "default",
+      "required_preparation": []
+    }
+  ],
+  "site": {
+    "birth_details": false,
+    "booking_for_someone_else": false,
+    "enquiry": true,
+    "offers": false,
+    "online_payment": true
   },
-  "buffer_after_minutes": 0,
-  "buffer_before_minutes": 0
+  "slot_step_minutes": 30,
+  "timezone": "Asia/Kolkata",
+  "version": 3
 }

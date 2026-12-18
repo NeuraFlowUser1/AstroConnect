@@ -1,16 +1,14 @@
 {
-  "version": 1,
-  "installation_id": "daccb464-1036-4d35-be47-8ef0f3c4a516",
+  "cron": "37 1 * * *",
   "environment": "production",
-  "owner_email": "astroadvicebyks@gmail.com",
   "folder": "15hxbUkqyupz4-WJa_Ug66_uiNFgGnZ60",
   "folder_name": "astro-advice-production-backups",
-  "repository": "NeuraFlowUser1/AstroConnect",
-  "cron": "37 1 * * *",
+  "installation_id": "daccb464-1036-4d35-be47-8ef0f3c4a516",
   "retention": {
-    "mode": "recent",
-    "recent_copies": 15,
     "daily_days": 0,
-    "monthly_months": 0
-  }
+    "mode": "recent",
+    "monthly_months": 0,
+    "recent_copies": 15
+  },
+  "version": 1
 }

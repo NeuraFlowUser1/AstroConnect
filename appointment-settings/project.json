@@ -1,198 +1,183 @@
 {
-  "version": 1,
-  "installation_id": "daccb464-1036-4d35-be47-8ef0f3c4a516",
-  "project_id": "003",
-  "label": "AstroAdvice by Kundan Singh",
-  "environment": "production",
-  "origin": "https://astroadvicebykundansingh.com",
   "aliases": [
     "https://www.astroadvicebykundansingh.com"
   ],
   "database_targets": {
-    "web": {
-      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
+    "backup": {
       "database": "neondb",
-      "role": "appointment_web",
+      "host": "ep-morning-boat-b3bcu6uq.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": false,
       "port": 5432,
-      "pooling": true
-    },
-    "staff": {
-      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
-      "database": "neondb",
-      "role": "appointment_staff",
-      "port": 5432,
-      "pooling": true
+      "role": "appointment_backup"
     },
     "company": {
+      "database": "neondb",
       "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
-      "database": "neondb",
-      "role": "appointment_company",
+      "pooling": true,
       "port": 5432,
-      "pooling": true
-    },
-    "worker": {
-      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
-      "database": "neondb",
-      "role": "appointment_worker",
-      "port": 5432,
-      "pooling": true
-    },
-    "maintenance": {
-      "host": "ep-morning-boat-b3bcu6uq.c-4.ap-southeast-1.aws.neon.tech",
-      "database": "neondb",
-      "role": "appointment_maintenance",
-      "port": 5432,
-      "pooling": false
-    },
-    "backup": {
-      "host": "ep-morning-boat-b3bcu6uq.c-4.ap-southeast-1.aws.neon.tech",
-      "database": "neondb",
-      "role": "appointment_backup",
-      "port": 5432,
-      "pooling": false
-    },
-    "migration": {
-      "host": "ep-morning-boat-b3bcu6uq.c-4.ap-southeast-1.aws.neon.tech",
-      "database": "neondb",
-      "role": "neondb_owner",
-      "port": 5432,
-      "pooling": false
+      "role": "appointment_company"
     },
     "journal": {
-      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
       "database": "neondb",
-      "role": "appointment_journal",
+      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": true,
       "port": 5432,
-      "pooling": true
+      "role": "appointment_journal"
+    },
+    "maintenance": {
+      "database": "neondb",
+      "host": "ep-morning-boat-b3bcu6uq.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": false,
+      "port": 5432,
+      "role": "appointment_maintenance"
+    },
+    "migration": {
+      "database": "neondb",
+      "host": "ep-morning-boat-b3bcu6uq.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": false,
+      "port": 5432,
+      "role": "neondb_owner"
+    },
+    "provider": {
+      "database": "neondb",
+      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": true,
+      "port": 5432,
+      "role": "appointment_provider"
+    },
+    "staff": {
+      "database": "neondb",
+      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": true,
+      "port": 5432,
+      "role": "appointment_staff"
+    },
+    "web": {
+      "database": "neondb",
+      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": true,
+      "port": 5432,
+      "role": "appointment_web"
+    },
+    "worker": {
+      "database": "neondb",
+      "host": "ep-morning-boat-b3bcu6uq-pooler.c-4.ap-southeast-1.aws.neon.tech",
+      "pooling": true,
+      "port": 5432,
+      "role": "appointment_worker"
     }
   },
+  "environment": "production",
+  "installation_id": "daccb464-1036-4d35-be47-8ef0f3c4a516",
+  "label": "AstroAdvice by Kundan Singh",
+  "origin": "https://astroadvicebykundansingh.com",
   "owners": {
-    "client_email": "astroadvicebyks@gmail.com",
-    "agency_email": "neuraflowindia@gmail.com"
+    "client_email": "astroadvicebyks@gmail.com"
   },
-  "sender": {
-    "name": "Astro Advice",
-    "email": "bookings@mail.astroadvicebykundansingh.com",
-    "reply_to": "astroadvicebyks@gmail.com"
-  },
+  "project_id": "003",
   "providers": {
-    "payment": "razorpay",
     "calendar": "google",
     "email": "resend",
+    "payment": "razorpay",
     "sms": null
   },
-  "worker": {
-    "name": "astro-advice-inquiry-delivery",
-    "origin": "https://astro-advice-inquiry-delivery.neuraflowindia.workers.dev"
+  "resource_notifications": {
+    "default": "astroadvicebyks@gmail.com"
+  },
+  "sender": {
+    "email": "bookings@mail.astroadvicebykundansingh.com",
+    "name": "Astro Advice",
+    "reply_to": "astroadvicebyks@gmail.com"
   },
   "surfaces": [
     {
-      "path": "/",
-      "class": "general"
+      "class": "general",
+      "path": "/"
     },
     {
-      "path": "/about",
-      "class": "general"
+      "class": "general",
+      "path": "/about"
     },
     {
-      "path": "/api/company",
-      "class": "company"
+      "class": "enquiry",
+      "path": "/api/enquiries"
     },
     {
-      "path": "/api/enquiries",
-      "class": "enquiry"
+      "class": "worker",
+      "path": "/api/internal"
     },
     {
-      "path": "/api/enquiry-studio",
-      "class": "enquiry"
+      "class": "provider",
+      "path": "/api/webhooks"
     },
     {
-      "path": "/api/internal",
-      "class": "worker"
+      "class": "booking",
+      "path": "/booking"
     },
     {
-      "path": "/api/webhooks",
-      "class": "provider"
+      "class": "booking",
+      "path": "/booking-help"
     },
     {
-      "path": "/booking",
-      "class": "booking"
+      "class": "booking",
+      "path": "/booking/access"
     },
     {
-      "path": "/booking-help",
-      "class": "booking"
+      "class": "booking",
+      "path": "/booking/receipt"
     },
     {
-      "path": "/booking/access",
-      "class": "booking"
+      "class": "enquiry",
+      "path": "/contact"
     },
     {
-      "path": "/booking/receipt",
-      "class": "booking"
+      "class": "general",
+      "path": "/privacy-policy"
     },
     {
-      "path": "/company",
-      "class": "company"
+      "class": "general",
+      "path": "/refund-policy"
     },
     {
-      "path": "/contact",
-      "class": "enquiry"
+      "class": "general",
+      "path": "/services"
     },
     {
-      "path": "/enquiries-studio",
-      "class": "enquiry"
+      "class": "general",
+      "path": "/services/laal-kitaab"
     },
     {
-      "path": "/privacy-policy",
-      "class": "general"
+      "class": "general",
+      "path": "/services/name-change"
     },
     {
-      "path": "/refund-policy",
-      "class": "general"
+      "class": "general",
+      "path": "/services/numerology"
     },
     {
-      "path": "/services",
-      "class": "general"
+      "class": "general",
+      "path": "/services/prashna-kundali"
     },
     {
-      "path": "/services/laal-kitaab",
-      "class": "general"
+      "class": "general",
+      "path": "/services/vastu"
     },
     {
-      "path": "/services/name-change",
-      "class": "general"
+      "class": "general",
+      "path": "/services/vedic-astrology"
     },
     {
-      "path": "/services/numerology",
-      "class": "general"
+      "class": "general",
+      "path": "/terms-and-conditions"
     },
     {
-      "path": "/services/prashna-kundali",
-      "class": "general"
-    },
-    {
-      "path": "/services/vastu",
-      "class": "general"
-    },
-    {
-      "path": "/services/vedic-astrology",
-      "class": "general"
-    },
-    {
-      "path": "/studio",
-      "class": "booking"
-    },
-    {
-      "path": "/studio/calendar",
-      "class": "booking"
-    },
-    {
-      "path": "/terms-and-conditions",
-      "class": "general"
-    },
-    {
-      "path": "/testimonials",
-      "class": "general"
+      "class": "general",
+      "path": "/testimonials"
     }
-  ]
+  ],
+  "version": 1,
+  "worker": {
+    "name": "astro-advice-inquiry-delivery",
+    "origin": "https://astro-advice-inquiry-delivery.neuraflowindia.workers.dev"
+  }
 }

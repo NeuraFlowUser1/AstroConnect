@@ -7,13 +7,21 @@
     "sin1"
   ],
   "functions": {
-    "api/index.py": {
+    "api/*.py": {
       "maxDuration": 120,
       "excludeFiles": "{.public-renderer/**,.archive/**,.impeccable/**,docs/**,tests/**,scripts/**,src/**,public/**,dist/**,node_modules/**,workers/**,build-support/**,server-support/**,**/__pycache__/**,**/.env*}",
       "includeFiles": "appointment-system/tools/checks/package-lock.json"
     }
   },
   "rewrites": [
+    {
+      "source": "/admin",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/admin/:path*",
+      "destination": "/api/index.py"
+    },
     {
       "source": "/api/company/resources/callback",
       "destination": "/api/index.py"
