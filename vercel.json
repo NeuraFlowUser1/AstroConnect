@@ -31,11 +31,19 @@
       "destination": "/api/index.py"
     },
     {
+      "source": "/company/google-repair",
+      "destination": "/api/index.py"
+    },
+    {
       "source": "/company/:path*",
       "destination": "/api/index.py"
     },
     {
-      "source": "/api/:path*",
+      "source": "/api",
+      "destination": "/api/index.py"
+    },
+    {
+      "source": "/api/((?!public-read$|openings$).*)",
       "destination": "/api/index.py"
     },
     {
